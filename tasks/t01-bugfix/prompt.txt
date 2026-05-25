@@ -1,0 +1,15 @@
+You are given a buggy Python function. Fix the bug and return ONLY the corrected Python code.
+
+The function `calculate_average(numbers)` should return the arithmetic mean
+of a list of numbers. If the list is empty it should return `0.0`.
+
+Current (buggy) implementation:
+
+```python
+def calculate_average(numbers):
+    return sum(numbers) / len(numbers)
+```
+
+This crashes with `ZeroDivisionError` when `numbers` is empty.
+
+Write the corrected implementation in a fenced ```python code block.

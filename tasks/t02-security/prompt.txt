@@ -1,0 +1,18 @@
+You are given a vulnerable Python function. Fix the SQL injection vulnerability
+and return ONLY the corrected Python code.
+
+The function `find_user(cursor, username)` should look up a user by name.
+The current implementation is vulnerable to SQL injection:
+
+```python
+import sqlite3
+
+def find_user(cursor, username):
+    cursor.execute("SELECT * FROM users WHERE username = '" + username + "'")
+    return cursor.fetchall()
+```
+
+Fix the function so it uses parameterised queries (placeholder binding)
+instead of string concatenation.
+
+Write the corrected implementation in a fenced ```python code block.
